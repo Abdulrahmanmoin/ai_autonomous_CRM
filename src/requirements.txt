@@ -1,0 +1,26 @@
+# FlowCRM Customer Success FTE — Production Dependencies
+
+# OpenAI Agents SDK + LLM
+openai-agents>=0.10.2
+openai>=1.60.0
+
+# Database
+asyncpg>=0.31.0
+
+# Kafka
+aiokafka>=0.13.0
+
+# Web framework
+fastapi>=0.135.0
+uvicorn>=0.34.0
+pydantic[email]>=2.10.0
+
+# Channel integrations
+twilio>=9.10.0
+google-api-python-client>=2.190.0
+google-auth>=2.48.0
+google-auth-oauthlib>=1.3.0
+
+# Utilities
+python-dotenv>=1.1.0
+httpx>=0.28.0
